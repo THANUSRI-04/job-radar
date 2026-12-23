@@ -1,0 +1,297 @@
+/* Main page */
+.jobs-page {
+    padding: 45px 50px;
+    min-height: 85vh;
+    background: linear-gradient(135deg, #faf7ff, #f3edff, #faf8ff);
+}
+
+/* Page heading */
+.jobs-page h1 {
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+    background: linear-gradient(90deg, #5b21b6, #9333ea, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Filters section */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: linear-gradient(135deg, #ffffff, #faf5ff);
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #eadcff;
+    box-shadow: 0 6px 22px rgba(91, 33, 182, 0.08);
+    margin-bottom: 38px;
+}
+
+.filters input,
+.filters select {
+    flex: 1;
+    min-width: 160px;
+    padding: 13px 15px;
+    border: 1px solid #ddd0f5;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    color: #39245b;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.filters input:focus,
+.filters select:focus {
+    border-color: #9333ea;
+    box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.12);
+}
+
+/* Filter button */
+.filters button {
+    padding: 12px 22px;
+    background: linear-gradient(135deg, #7c3aed, #a855f7);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.filters button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(124, 58, 237, 0.3);
+}
+
+/* Job list heading */
+.job-list h2 {
+    color: #4c1d95;
+    margin-bottom: 22px;
+    font-size: 23px;
+}
+
+/* Job cards */
+.job-card {
+    position: relative;
+    background: linear-gradient(120deg, #ffffff, #fcfaff);
+    padding: 27px;
+    border-radius: 17px;
+    margin-bottom: 22px;
+    border: 1px solid #eadcff;
+    box-shadow: 0 5px 18px rgba(91, 33, 182, 0.07);
+    transition: all 0.35s ease;
+}
+
+.job-card:hover {
+    transform: translateY(-7px);
+    border-color: #c084fc;
+    box-shadow: 0 14px 30px rgba(124, 58, 237, 0.16);
+}
+
+/* Job card header */
+.job-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.job-card h3 {
+    color: #6d28d9;
+    font-size: 20px;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+.job-card:hover h3 {
+    color: #9333ea;
+}
+
+/* Job details */
+.job-card p {
+    color: #6b5b80;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+/* Bookmark button */
+.bookmark-btn {
+    background: #f3e8ff;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    color: #8b5cf6;
+    padding: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.bookmark-btn:hover {
+    background: #e9d5ff;
+    color: #6d28d9;
+    transform: scale(1.12);
+}
+
+.bookmark-btn:has(svg[fill="currentColor"]) {
+    color: #7c3aed;
+}
+
+/* Apply button */
+.apply-btn {
+    padding: 11px 23px;
+    background: linear-gradient(135deg, #7c3aed, #a855f7);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 4px 10px rgba(124, 58, 237, 0.18);
+    transition: all 0.3s ease;
+}
+
+.apply-btn:hover {
+    background: linear-gradient(135deg, #6d28d9, #9333ea);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(124, 58, 237, 0.3);
+}
+
+.apply-btn:active,
+.filters button:active {
+    transform: scale(0.96);
+}
+
+/* Empty results */
+.job-list>p {
+    color: #7c6a94;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .jobs-page {
+        padding: 35px 25px;
+    }
+
+    .job-card-header {
+        flex-wrap: wrap;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .jobs-page {
+        padding: 28px 16px;
+    }
+
+    .jobs-page h1 {
+        font-size: 27px;
+    }
+
+    .filters {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .filters input,
+    .filters select,
+    .filters button {
+        width: 100%;
+    }
+
+    .job-card {
+        padding: 20px;
+    }
+
+    .job-card-header {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+    }
+
+    .job-card-header h3 {
+        font-size: 17px;
+    }
+
+    .apply-btn {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+    .job-card,
+    .apply-btn,
+    .bookmark-btn,
+    .filters button {
+        transition: none;
+    }
+
+    .job-card:hover,
+    .apply-btn:hover,
+    .bookmark-btn:hover {
+        transform: none;
+    }
+}
+
+/* Custom dropdown styling */
+.filters select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    background-color: #ffffff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%237c3aed' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 16px;
+
+    padding: 13px 42px 13px 15px;
+    border: 1px solid #ddd0f5;
+    border-radius: 10px;
+
+    color: #4c1d95;
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filters select:hover {
+    border-color: #a855f7;
+    background-color: #fcfaff;
+    box-shadow: 0 3px 10px rgba(124, 58, 237, 0.1);
+}
+
+.filters select:focus {
+    border-color: #7c3aed;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.15);
+}
+
+/* Dropdown options */
+.filters select option {
+    background-color: #ffffff;
+    color: #4c1d95;
+    padding: 12px;
+    font-weight: 500;
+}
+
+.filters select option:checked {
+    background: #e9d5ff;
+    color: #6d28d9;
+}
